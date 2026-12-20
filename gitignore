@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local e-book working artifacts (never commit copyrighted books!)
+*.epub
+*.pdf
+*.txt
+*.moyun.json
+!reader/demo/*.moyun.json
+extracted_figures/
+slices/
